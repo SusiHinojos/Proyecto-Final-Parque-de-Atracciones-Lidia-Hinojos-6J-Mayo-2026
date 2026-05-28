@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "774956344743",
+    "project_id": "parquedeatraccionesdb",
+    "storage_bucket": "parquedeatraccionesdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774956344743:android:d6e3171d7a87a4cf670282",
+        "android_client_info": {
+          "package_name": "com.example.parquedeatracciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5YLZWcugmvVKuDmUBtqgtqYlZAOUg2lI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
